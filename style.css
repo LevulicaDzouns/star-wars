@@ -1,0 +1,39 @@
+body {
+    background: url("https://static.wikia.nocookie.net/starwars/images/2/2c/Starfield.jpg/revision/latest/scale-to-width-down/1200?cb=20210820011702") no-repeat center center fixed;
+    background-size: cover;
+    color: yellow;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.naslov {
+    font-size: 36px;
+    margin-top: 20px;
+}
+
+.podnaslov {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.meni {
+    list-style-type: none;
+    padding: 0;
+}
+
+.meni li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.meni a {
+    color: yellow;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tabela {
+    margin: 0 auto;
+    border-collapse: collapse;
+    color: yellow;
+}
